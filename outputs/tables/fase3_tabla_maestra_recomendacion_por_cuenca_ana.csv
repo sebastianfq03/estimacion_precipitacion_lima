@@ -1,0 +1,8 @@
+basin_code,uh_code,basin_name,n_stations,elev_range_m,ganador_mensual_4prod,kge_4prod,satelite_ganador_mensual,satelite_kge_mensual,satelite_rmse_mm,satelite_pbias_pct,satelite_ganador_diario_huaicos,satelite_csi_diario,satelite_pod_diario,satelite_far_diario
+1,13756,Cuenca Huaura,4,1867-4431,pisco_v3,0.7491,chirps_v2,0.4244,55.05,-31.57,gpm_imerg,0.2934,0.3442,0.3346
+2,137558,Cuenca Chancay-Huaral,3,339-3509,pisco_v3,0.9178,chirps_v2,0.7198,24.37,-26.14,gpm_imerg,0.3443,0.3685,0.1604
+3,137556,Cuenca Chillón,4,2654-3994,pisco_v3,0.8861,chirps_v2,0.7719,24.84,-19.33,gpm_imerg,0.31,0.3482,0.2612
+4,137554,Cuenca Rímac,10,634-4500,pisco_v3,0.8908,chirps_v2,0.7863,24.82,-16.29,gpm_imerg,0.3158,0.354,0.2548
+5,1375534,Cuenca Lurín,3,1518-3890,pisco_v3,0.6865,chirps_v2,0.5498,40.81,-41.59,gpm_imerg,0.2261,0.2401,0.2044
+6,137552,Cuenca Mala,2,2848-3171,pisco_v3,0.8426,gpm_imerg,0.64,42.0,-32.15,gpm_imerg,0.3264,0.3654,0.2466
+7,13754,Cuenca Cañete,5,303-4256,pisco_v3,0.8502,gpm_imerg,0.7206,19.41,-3.38,gpm_imerg,0.243,0.3071,0.4618

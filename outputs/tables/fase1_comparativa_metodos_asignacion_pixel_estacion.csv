@@ -1,0 +1,13 @@
+product,native_res_deg,extraction_method_code,extraction_method_label,unique_station_series,mean_abs_elev_error_m,monthly_KGE,monthly_r,monthly_RMSE_mm,monthly_MAE_mm,monthly_PBIAS_pct,daily_CSI_1mm
+chirps_v2,0.05,1_Vecino_Mas_Cercano (Nearest Neighbor),Vecino más Cercano (1 Nodo Bruto),30/31,311.7,0.6095,0.8211,36.37,17.91,-32.97,0.5396
+chirps_v2,0.05,2_Interpolacion_Bilineal (4 Nodos Nativos),Bilineal Sub-Píxel (4 Nodos Nativos),31/31,346.3,0.6396,0.8286,35.1,16.98,-29.25,0.5462
+chirps_v2,0.05,3_Hibrido_Bilineal_Topografico (Kernel 3x3 DEM - Oficial),Híbrido Bilineal + Kernel Topográfico 3x3 (Oficial),31/31,182.8,0.7147,0.8397,32.26,15.34,-21.38,0.557
+gpm_imerg,0.1,1_Vecino_Mas_Cercano (Nearest Neighbor),Vecino más Cercano (1 Nodo Bruto),29/31,593.1,0.603,0.9041,33.71,17.93,-35.46,0.5947
+gpm_imerg,0.1,2_Interpolacion_Bilineal (4 Nodos Nativos),Bilineal Sub-Píxel (4 Nodos Nativos),31/31,645.9,0.613,0.9036,33.31,17.6,-33.47,0.5988
+gpm_imerg,0.1,3_Hibrido_Bilineal_Topografico (Kernel 3x3 DEM - Oficial),Híbrido Bilineal + Kernel Topográfico 3x3 (Oficial),31/31,363.6,0.6565,0.8592,33.18,16.39,-29.4,0.6087
+persiann_cdr,0.25,1_Vecino_Mas_Cercano (Nearest Neighbor),Vecino más Cercano (1 Nodo Bruto),19/31,905.8,0.4687,0.826,41.91,23.35,-43.75,0.4956
+persiann_cdr,0.25,2_Interpolacion_Bilineal (4 Nodos Nativos),Bilineal Sub-Píxel (4 Nodos Nativos),31/31,809.8,0.4612,0.8344,41.99,23.48,-43.42,0.4974
+persiann_cdr,0.25,3_Hibrido_Bilineal_Topografico (Kernel 3x3 DEM - Oficial),Híbrido Bilineal + Kernel Topográfico 3x3 (Oficial),31/31,392.8,0.5473,0.8521,37.88,20.9,-35.44,0.5281
+pisco_v3,0.1,1_Vecino_Mas_Cercano (Nearest Neighbor),Vecino más Cercano (1 Nodo Bruto),29/31,593.1,0.8728,0.8998,24.51,11.96,-4.96,0.6422
+pisco_v3,0.1,2_Interpolacion_Bilineal (4 Nodos Nativos),Bilineal Sub-Píxel (4 Nodos Nativos),31/31,645.9,0.8658,0.8979,24.66,12.32,-1.56,0.6303
+pisco_v3,0.1,3_Hibrido_Bilineal_Topografico (Kernel 3x3 DEM - Oficial),Híbrido Bilineal + Kernel Topográfico 3x3 (Oficial),31/31,363.6,0.8695,0.8937,25.16,12.13,-3.0,0.6315

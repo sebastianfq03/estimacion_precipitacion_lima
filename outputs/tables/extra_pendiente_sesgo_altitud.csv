@@ -1,0 +1,7 @@
+model,n_stations,slope_mm_mes_per_km,slope_mm_d_per_km,r_pearson,p_value,mean_bias_mm_mes,mean_bias_mm_d
+CHIRPS v2.0,31,-7.861,-0.2615,-0.6889,2e-05,-8.442,-0.2824
+GPM IMERG V07,31,-9.596,-0.3188,-0.7385,0.0,-11.484,-0.3836
+PERSIANN-CDR,31,-13.007,-0.4321,-0.9011,0.0,-14.005,-0.4678
+PISCOp v3.0,31,-2.945,-0.0983,-0.4226,0.01787,-1.4,-0.0475
+KED satelital puro,31,2.427,0.0794,0.1369,0.46285,4.367,0.1429
+KED completo,31,0.203,0.0064,0.0212,0.90976,1.617,0.0525

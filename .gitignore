@@ -1,0 +1,43 @@
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+
+# Python y entornos virtuales
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+
+# Subproyecto/carpeta pesada anidada (datos PISCO >1.5 GB)
+Precipitacion/
+
+# Datos crudos, procesados, rasters y archivos comprimidos pesados
+data/raw/
+data/processed/
+outputs/rasters/
+*.nc
+*.gpkg
+*.tif
+*.tiff
+*.hdf
+*.hdf5
+*.zip
+*.rar
+*.7z
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/

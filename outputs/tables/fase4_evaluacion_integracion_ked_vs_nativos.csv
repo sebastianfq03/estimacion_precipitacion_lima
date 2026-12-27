@@ -1,0 +1,36 @@
+altitudinal_zone_id,altitudinal_zone,model_product,n_samples,obs_mean_mm,sim_mean_mm,KGE,r_pearson,beta_bias_ratio,gamma_var_ratio,RMSE_mm,MAE_mm,PBIAS_pct
+0,0_Global_Lima_Region,CHIRPS v2.0 (Nativo 0.05°),1851,36.33,28.57,0.7147,0.8397,0.7862,0.8999,32.26,15.34,-21.38
+0,0_Global_Lima_Region,NASA GPM IMERG V07 (Nativo 0.10°),1851,36.33,25.65,0.6565,0.8592,0.706,0.8917,33.18,16.39,-29.4
+0,0_Global_Lima_Region,NOAA PERSIANN-CDR (Nativo 0.25°),1851,36.33,23.46,0.5473,0.8521,0.6456,0.7603,37.88,20.9,-35.44
+0,0_Global_Lima_Region,PISCOp v3.0 SENAMHI (Nativo 0.10°),1851,36.33,35.24,0.8695,0.8937,0.97,0.9305,25.16,12.13,-3.0
+0,0_Global_Lima_Region,Campo Base Satélite Ganador Zonal,1851,36.33,28.27,0.7136,0.8476,0.7781,0.9022,31.86,15.13,-22.19
+0,0_Global_Lima_Region,Deriva Externa Satélite + DEM (Sin Kriging),1851,36.33,37.36,0.829,0.8776,1.0283,0.884,26.93,13.93,2.83
+0,0_Global_Lima_Region,Integración KED / Residual Kriging (Satélite + DEM + Estaciones),1851,36.33,37.69,0.8872,0.9138,1.0374,0.9376,23.03,11.68,3.74
+1,Costa / Chala (0-800 m),CHIRPS v2.0 (Nativo 0.05°),278,1.34,6.35,-2.7994,0.508,4.757,0.7206,11.81,5.35,375.7
+1,Costa / Chala (0-800 m),NASA GPM IMERG V07 (Nativo 0.10°),278,1.34,5.77,-2.3934,0.4763,4.3201,0.5338,8.39,4.74,332.01
+1,Costa / Chala (0-800 m),NOAA PERSIANN-CDR (Nativo 0.25°),278,1.34,11.37,-6.5599,0.4697,8.5115,0.33,13.33,10.16,751.15
+1,Costa / Chala (0-800 m),PISCOp v3.0 SENAMHI (Nativo 0.10°),278,1.34,3.05,-0.3776,0.5386,2.2808,0.7891,5.59,2.16,128.08
+1,Costa / Chala (0-800 m),Campo Base Satélite Ganador Zonal,278,1.34,5.77,-2.3934,0.4763,4.3201,0.5338,8.39,4.74,332.01
+1,Costa / Chala (0-800 m),Deriva Externa Satélite + DEM (Sin Kriging),278,1.34,1.32,0.1901,0.3493,0.9884,0.5179,3.34,1.78,-1.16
+1,Costa / Chala (0-800 m),Integración KED / Residual Kriging (Satélite + DEM + Estaciones),278,1.34,1.47,0.421,0.4449,1.0973,0.8673,3.61,1.61,9.73
+2,"Yunga Fluvial (800-2,300 m)",CHIRPS v2.0 (Nativo 0.05°),256,7.97,13.39,0.234,0.7265,1.6806,0.7791,16.18,7.82,68.06
+2,"Yunga Fluvial (800-2,300 m)",NASA GPM IMERG V07 (Nativo 0.10°),256,7.97,11.9,0.388,0.7762,1.4932,0.7151,12.39,6.93,49.32
+2,"Yunga Fluvial (800-2,300 m)",NOAA PERSIANN-CDR (Nativo 0.25°),256,7.97,16.05,-0.126,0.7442,2.0137,0.5817,15.66,10.1,101.37
+2,"Yunga Fluvial (800-2,300 m)",PISCOp v3.0 SENAMHI (Nativo 0.10°),256,7.97,11.61,0.4471,0.8128,1.4574,0.7523,11.55,6.29,45.74
+2,"Yunga Fluvial (800-2,300 m)",Campo Base Satélite Ganador Zonal,256,7.97,11.9,0.388,0.7762,1.4932,0.7151,12.39,6.93,49.32
+2,"Yunga Fluvial (800-2,300 m)",Deriva Externa Satélite + DEM (Sin Kriging),256,7.97,10.77,0.4511,0.6887,1.3511,0.7153,13.43,7.17,35.11
+2,"Yunga Fluvial (800-2,300 m)",Integración KED / Residual Kriging (Satélite + DEM + Estaciones),256,7.97,10.13,0.5541,0.7197,1.2708,0.7836,12.82,6.24,27.08
+3,"Quechua / Suni (2,300-4,000 m)",CHIRPS v2.0 (Nativo 0.05°),1087,45.01,34.41,0.7238,0.8869,0.7643,0.9107,30.84,16.19,-23.57
+3,"Quechua / Suni (2,300-4,000 m)",NASA GPM IMERG V07 (Nativo 0.10°),1087,45.01,32.06,0.6875,0.9214,0.7122,0.9071,30.49,17.1,-28.78
+3,"Quechua / Suni (2,300-4,000 m)",NOAA PERSIANN-CDR (Nativo 0.25°),1087,45.01,26.55,0.5528,0.9003,0.5897,0.8525,38.83,22.2,-41.03
+3,"Quechua / Suni (2,300-4,000 m)",PISCOp v3.0 SENAMHI (Nativo 0.10°),1087,45.01,43.69,0.8835,0.9007,0.9705,0.9467,25.23,13.43,-2.95
+3,"Quechua / Suni (2,300-4,000 m)",Campo Base Satélite Ganador Zonal,1087,45.01,34.41,0.7238,0.8869,0.7643,0.9107,30.84,16.19,-23.57
+3,"Quechua / Suni (2,300-4,000 m)",Deriva Externa Satélite + DEM (Sin Kriging),1087,45.01,45.36,0.8633,0.9053,1.0076,0.9018,24.62,13.86,0.76
+3,"Quechua / Suni (2,300-4,000 m)",Integración KED / Residual Kriging (Satélite + DEM + Estaciones),1087,45.01,46.28,0.9197,0.9317,1.0281,0.9685,21.4,11.74,2.81
+4,"Puna / Jalca (>4,000 m)",CHIRPS v2.0 (Nativo 0.05°),230,69.18,44.7,0.4983,0.6834,0.6462,1.1622,58.48,31.79,-35.38
+4,"Puna / Jalca (>4,000 m)",NASA GPM IMERG V07 (Nativo 0.10°),230,69.18,34.7,0.3518,0.6518,0.5016,1.225,64.91,37.63,-49.84
+4,"Puna / Jalca (>4,000 m)",NOAA PERSIANN-CDR (Nativo 0.25°),230,69.18,31.72,0.4164,0.7842,0.4586,1.0293,62.73,39.76,-54.14
+4,"Puna / Jalca (>4,000 m)",PISCOp v3.0 SENAMHI (Nativo 0.10°),230,69.18,60.55,0.7716,0.8092,0.8754,0.9846,43.59,24.54,-12.46
+4,"Puna / Jalca (>4,000 m)",Campo Base Satélite Ganador Zonal,230,69.18,44.7,0.4983,0.6834,0.6462,1.1622,58.48,31.79,-35.38
+4,"Puna / Jalca (>4,000 m)",Deriva Externa Satélite + DEM (Sin Kriging),230,69.18,72.75,0.6269,0.701,1.0516,0.7829,52.54,36.5,5.16
+4,"Puna / Jalca (>4,000 m)",Integración KED / Residual Kriging (Satélite + DEM + Estaciones),230,69.18,71.57,0.7386,0.8012,1.0346,0.8338,43.64,29.65,3.46

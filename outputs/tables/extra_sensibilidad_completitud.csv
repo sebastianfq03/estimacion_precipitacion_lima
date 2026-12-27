@@ -1,0 +1,4 @@
+criterio,n_station_months,CHIRPS_KGE,CHIRPS_RMSE,KED_puro_KGE,KED_puro_RMSE,KED_full_KGE,KED_full_RMSE
+>= 50% días válidos,1883,0.7158,32.02,0.8103,30.67,0.8898,22.81
+>= 85% días válidos (oficial),1851,0.7147,32.26,0.8071,30.95,0.8872,23.03
+>= 25 días válidos,1865,0.7152,32.14,0.8084,30.83,0.8886,22.94
