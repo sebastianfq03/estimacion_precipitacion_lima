@@ -127,13 +127,15 @@ Estimacion_Precipitaciones_Satelitales_Geoestadistica_Lima/
 ## 6. Reproducción
 
 ```powershell
-# Usar el entorno virtual del proyecto:
-$py = ".\Precipitacion\.venv\Scripts\python.exe"
+# 1. Crear entorno virtual e instalar dependencias
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$py = ".\.venv\Scripts\python.exe"
 
-# Análisis complementarios y reconciliación (sin requerir GEE):
+# 2. Análisis complementarios y reconciliación (requiere los datos locales en data/)
 & $py src/extra_analyses_consultoria.py
 
-# Regenerar las 10 figuras editoriales y compilar el informe MD + PDF:
+# 3. Regenerar las 10 figuras editoriales y compilar el informe MD + PDF:
 & $py src/generate_new_report_figures.py
 & $py src/build_final_report.py
 ```
